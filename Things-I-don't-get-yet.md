@@ -1,0 +1,24 @@
+Some things that I could get a better understanding of:
+
+-Using Git
+
+-Navigating GitHub (will come with time) 
+
+-Understanding some of the structure and logic behind more complex code.  To walk through the logic of 
+this = that and this effects that would help me in understanding a little better.
+e.g.- {|number,index|array[index]=number.to_i
+
+-Pulling info from array's
+
+  DAY 2
+-Complex Ruby equations, could use more help on key,values
+
+-Git branches, still a little confusion behind these
+
+  DAY 3 
+
+-Ruby iterations that occur on top of themselves
+
+-The structure of a Ruby "sentence" is a little fuzzy
+
+-If an error pops up, going through to test is still a bit scary
