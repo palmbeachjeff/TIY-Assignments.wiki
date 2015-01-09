@@ -22,3 +22,9 @@ e.g.- {|number,index|array[index]=number.to_i
 -The structure of a Ruby "sentence" is a little fuzzy
 
 -If an error pops up, going through to test is still a bit scary
+
+DAY 4
+
+-Some of the interactions with hashs/arrays/strings are still a little confusing.
+
+-The game and concept of having two screens open while testing a game is still quite confusing
