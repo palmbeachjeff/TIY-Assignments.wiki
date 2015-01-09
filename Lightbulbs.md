@@ -20,3 +20,7 @@ I was able to push all of the previous day's work into Git Hub and so to reitera
 I'm a little deeper into Ruby and converting the logic of solving the problems into the language of actually solving
 the problems, but I don't feel as comfortable as I would like to with the methods/strings/iterating on top of 
 themselves
+
+Day 4
+
+By far the biggest lightbulb moment was using Git very effectively today.  While it wasn't a light bulb moment, a lot of the Ruby code review was helpful and encouraging during spots
