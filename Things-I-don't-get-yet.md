@@ -28,3 +28,9 @@ DAY 4
 -Some of the interactions with hashs/arrays/strings are still a little confusing.
 
 -The game and concept of having two screens open while testing a game is still quite confusing
+
+1/12/15 
+- Writing the test code is still pretty confusing for me.  
+
+- The syntax of Ruby is still a little fuzzy as well.  Usually my errors are due to a simple comma or an apostrophe in the wrong spot 
+
