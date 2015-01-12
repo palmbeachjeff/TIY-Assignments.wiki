@@ -45,4 +45,18 @@ The parts that I really connected with were the implementation of Git. I also li
 The way it could be presented better would be if it was a little more visual. The material gets discussed and walked through step by step. For some of the concepts, it'd be extremely helpful if we paused and reinforced the idea with some visual learning.
 
 Some of the git information was review, but was much needed.
+
+
+Were the expectations clear? 
+What parts really connected with you? 
+Could any topics have been presented better? 
+Was any of the assignment a review for you?'
+
+1/12/15 - The expectations were clear on all assignments, the Wolfpack exercise was a little tough to understand, but I will try to work through the test_program.
+
+The parts that connected was slowly piecing together card.rb vs card_test.rb files.  I felt like I understood some parts of the structure while working through the lecture today.
+
+I'm still a little confused why and the context of using the test portion in the real world in a project form, that would be cool to know.
+
+Technically, today was review, but in reality, it really helped me get a better grasp of the concepts.
     
