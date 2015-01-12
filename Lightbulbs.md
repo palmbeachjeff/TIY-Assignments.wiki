@@ -24,3 +24,6 @@ themselves
 Day 4
 
 By far the biggest lightbulb moment was using Git very effectively today.  While it wasn't a light bulb moment, a lot of the Ruby code review was helpful and encouraging during spots
+
+1/12/15 - For the first time in a few days, I was following along with the methods and how they interact during the lecture portion.  Git is fairly easy to understand at this point as well, and pushing and committing homework and then getting it checked is understood.
+
