@@ -34,3 +34,7 @@ DAY 4
 
 - The syntax of Ruby is still a little fuzzy as well.  Usually my errors are due to a simple comma or an apostrophe in the wrong spot 
 
+1/14/15
+-testing and walking through that logic are still a little bit confusing to me, I tend to just want to write the code.
+
+-still a little fuzzy on some of the methods and structure of the syntax
