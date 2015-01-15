@@ -68,3 +68,7 @@ Could any topics have been presented better?
 Was any of the assignment a review for you?
 
 The expectations were very clear today for what needs to be accomplished.  I really connected with the methods we went over today.  It was very encouraging to go through the frequently used methods and apply them one by one.  It took awhile, but has been the best thing and most helpful thing that we've done so far in my opinion.  The only topics I would've advocated being presented better was going through the remaining methods that were a part of the homework because when we see how they are used in irb, it's extremely helpful!  The whole assignment was review of previous homework, but for the first time, I understand what and how to complete the assignments.
+
+1-15-2015
+
+Today, the expectations were clear and going through all the exercises and walking through how to test and build out the houses example was helpful....I connected when using the methods in the example today.  The topics were covered in a lot of detail today, it was very helpful.
