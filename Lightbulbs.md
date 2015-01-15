@@ -28,3 +28,5 @@ By far the biggest lightbulb moment was using Git very effectively today.  While
 1/12/15 - For the first time in a few days, I was following along with the methods and how they interact during the lecture portion.  Git is fairly easy to understand at this point as well, and pushing and committing homework and then getting it checked is understood.
 
 1/14/15- Today was the best day that I've had so far regarding LightBulbs.  Going through the methods was extremely helpful in regards to understanding the structure of the code.  I think it'd help if we went through all the remaining methods as well anyways. 
+
+1/15/15 - No new lightbulbs today, a lot of review of building a test along with the code to build out the project.  I hope to experience some lightbulbs as I start building out this project.
