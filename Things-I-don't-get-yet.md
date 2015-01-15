@@ -40,3 +40,7 @@ DAY 4
 -testing and walking through that logic are still a little bit confusing to me, I tend to just want to write the code.
 
 -still a little fuzzy on some of the methods and structure of the syntax
+
+1/15/15
+
+-Setting up the 3 card poker app, I already know that setting up the tests is going to be a challenge along with making sure all the sheets are talking to each other.
