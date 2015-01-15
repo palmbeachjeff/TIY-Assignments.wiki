@@ -59,4 +59,12 @@ The parts that connected was slowly piecing together card.rb vs card_test.rb fil
 I'm still a little confused why and the context of using the test portion in the real world in a project form, that would be cool to know.
 
 Technically, today was review, but in reality, it really helped me get a better grasp of the concepts.
-    
+
+1/14/15 -    
+
+Were the expectations clear? 
+What parts really connected with you? 
+Could any topics have been presented better? 
+Was any of the assignment a review for you?
+
+The expectations were very clear today for what needs to be accomplished.  I really connected with the methods we went over today.  It was very encouraging to go through the frequently used methods and apply them one by one.  It took awhile, but has been the best thing and most helpful thing that we've done so far in my opinion.  The only topics I would've advocated being presented better was going through the remaining methods that were a part of the homework because when we see how they are used in irb, it's extremely helpful!  The whole assignment was review of previous homework, but for the first time, I understand what and how to complete the assignments.
