@@ -44,3 +44,6 @@ DAY 4
 1/15/15
 
 -Setting up the 3 card poker app, I already know that setting up the tests is going to be a challenge along with making sure all the sheets are talking to each other.
+
+1/20/15 
+-It's not that I don't understand, but repetition will really help grasp all the calling of objects and use of Methods within Sublime.
