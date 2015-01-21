@@ -32,3 +32,5 @@ By far the biggest lightbulb moment was using Git very effectively today.  While
 1/15/15 - No new lightbulbs today, a lot of review of building a test along with the code to build out the project.  I hope to experience some lightbulbs as I start building out this project.
 
 1/20/15 - Lightbulbs were frequent today as well, a lot of testing was reinforced and learned several things.  Some of the notes of things that I didn't know or wanted to reinforce by writing down were using the collect method for the value of the cards/suits for 3 card poker.  In addition to that, the how to use the flatten method and that we used it today to flatten arrays within other arrays.  I also learned what ||= means and that it's used to refer to an instance variable, but that it's not replicated if that sign is there, it essentially means "or if it already exists, ignore".  Also, referencing classes from other classes from a new learning today e.g. Supervisor was similar to Employee class so we used class Supervisor < Employee.
+
+1/21/15 - The only lightbulbs included review of HTML and some helpful way to incorporate Ruby into HTML.
