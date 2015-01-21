@@ -47,3 +47,6 @@ DAY 4
 
 1/20/15 
 -It's not that I don't understand, but repetition will really help grasp all the calling of objects and use of Methods within Sublime.
+
+1/21/15
+-I already know that I'm going to struggle with understanding how HTML and Ruby interact when trying to get all these cards on a page.
