@@ -72,3 +72,6 @@ The expectations were very clear today for what needs to be accomplished.  I rea
 1-15-2015
 
 Today, the expectations were clear and going through all the exercises and walking through how to test and build out the houses example was helpful....I connected when using the methods in the example today.  The topics were covered in a lot of detail today, it was very helpful.
+
+1-21-2015
+Todays assignment and expectations were clear, but it's definitely going to take awhile to complete.  A way to link HTML features and Ruby in a little more depth would help for assignment.  I do like the Codewars part though for extra "reps" 
