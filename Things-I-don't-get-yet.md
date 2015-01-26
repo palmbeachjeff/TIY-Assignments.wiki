@@ -50,3 +50,6 @@ DAY 4
 
 1/21/15
 -I already know that I'm going to struggle with understanding how HTML and Ruby interact when trying to get all these cards on a page.
+
+1/26/15
+-I think the hardest concept of databases is getting them to interact with each other or several of them to "talk" and extracting information based on that information alone.
