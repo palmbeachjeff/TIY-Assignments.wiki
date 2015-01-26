@@ -75,3 +75,6 @@ Today, the expectations were clear and going through all the exercises and walki
 
 1-21-2015
 Todays assignment and expectations were clear, but it's definitely going to take awhile to complete.  A way to link HTML features and Ruby in a little more depth would help for assignment.  I do like the Codewars part though for extra "reps" 
+
+1/26/2015
+Today, the expectations are clear, I believe the challenge as usual will be setting up the homework to ensure the process is done correctly.  We learned exclusively about databases today, but I thought the overall content was clear and that we would be able to complete in some fashion while struggling through it.
