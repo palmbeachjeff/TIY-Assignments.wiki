@@ -53,3 +53,6 @@ DAY 4
 
 1/26/15
 -I think the hardest concept of databases is getting them to interact with each other or several of them to "talk" and extracting information based on that information alone.
+
+1/27/2015
+I don't understand some of the "administrative" things that we are doing or using to enter our databases work.  However, I do understand how to use Ruby within the Rails itself to com out with the equation that we are searching for.
