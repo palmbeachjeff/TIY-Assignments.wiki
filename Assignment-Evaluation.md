@@ -78,3 +78,6 @@ Todays assignment and expectations were clear, but it's definitely going to take
 
 1/26/2015
 Today, the expectations are clear, I believe the challenge as usual will be setting up the homework to ensure the process is done correctly.  We learned exclusively about databases today, but I thought the overall content was clear and that we would be able to complete in some fashion while struggling through it.
+
+1/27/2015
+Our assignment is to go through all the methods we went through yesterday only this time, we are supposed to use Rails for all the formulas instead of the more tedious SQL methods.
