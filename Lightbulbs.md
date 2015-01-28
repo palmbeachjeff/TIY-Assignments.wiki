@@ -38,3 +38,5 @@ By far the biggest lightbulb moment was using Git very effectively today.  While
 1/26/2015- Today we only discussed databases, so going through all the elements and features of databases were all lightbulb moments from a learning perspective.  I personally loved learning about databases because there are so many applications to building one in real life.
 
 1/27/2015- Using Rails was much easier it seemed than was using SQL yesterday.  It's also interesting that we can use instance variables within the code itself without changing the database.  Using Rails was the lightbulb, but there will have to be a fair amount of repetition to ensure that I understand all of it.
+
+1/28/2015- Interacting with databases was hugely helpful today and makes a lot of sense as we went through it together as a class.  I probably should've taken more notes, but the Ruby How-to for Active Record should suffice.
