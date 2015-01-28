@@ -56,3 +56,6 @@ DAY 4
 
 1/27/2015
 I don't understand some of the "administrative" things that we are doing or using to enter our databases work.  However, I do understand how to use Ruby within the Rails itself to com out with the equation that we are searching for.
+
+1/28/2015
+Creating methods within the Active Record itself was fairly confusing, as the confusing part was if it's on page 'a' then we don't need to put it on page 'b', but sometimes, we do reference it on page 'c' so we don't need to put it on page 'a'.
