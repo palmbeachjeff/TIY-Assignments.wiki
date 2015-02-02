@@ -59,3 +59,6 @@ I don't understand some of the "administrative" things that we are doing or usin
 
 1/28/2015
 Creating methods within the Active Record itself was fairly confusing, as the confusing part was if it's on page 'a' then we don't need to put it on page 'b', but sometimes, we do reference it on page 'c' so we don't need to put it on page 'a'.
+
+2/2/2015
+I don't fully understand the flow of user => database => back to browser, hopefully this lesson will help fill in some of those gaps.
