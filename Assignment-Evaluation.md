@@ -84,3 +84,6 @@ Our assignment is to go through all the methods we went through yesterday only t
 
 1/28/2015
 Our assignment is going to be similar to creating our own new database with some key first entries.  I think the assignment is clear, setting up is again, the only part that I'm worried about.
+
+2/2/2015
+Our assignment was tough today in terms of the volume of material that we covered.  The assignment should be fairly straight forward though as long as I read the documentation, which of course is a given.
