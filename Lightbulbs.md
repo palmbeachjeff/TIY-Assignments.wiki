@@ -40,3 +40,6 @@ By far the biggest lightbulb moment was using Git very effectively today.  While
 1/27/2015- Using Rails was much easier it seemed than was using SQL yesterday.  It's also interesting that we can use instance variables within the code itself without changing the database.  Using Rails was the lightbulb, but there will have to be a fair amount of repetition to ensure that I understand all of it.
 
 1/28/2015- Interacting with databases was hugely helpful today and makes a lot of sense as we went through it together as a class.  I probably should've taken more notes, but the Ruby How-to for Active Record should suffice.
+
+2/2/2015
+Seeding databases and reviewing that was helpful this morning.  It really helped me to understand the way that Ruby and Rails work together with databases.
