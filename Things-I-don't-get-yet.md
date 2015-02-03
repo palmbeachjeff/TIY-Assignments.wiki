@@ -62,3 +62,6 @@ Creating methods within the Active Record itself was fairly confusing, as the co
 
 2/2/2015
 I don't fully understand the flow of user => database => back to browser, hopefully this lesson will help fill in some of those gaps.
+
+2/3/2015
+I don't understand fully yet how instance variables and Classes all communicate in Rails, it seems like sometimes it's capitilized, other times it's plural, just the repetition of that should help quite a bit.
