@@ -43,3 +43,6 @@ By far the biggest lightbulb moment was using Git very effectively today.  While
 
 2/2/2015
 Seeding databases and reviewing that was helpful this morning.  It really helped me to understand the way that Ruby and Rails work together with databases.
+
+2/3/2015
+I'm going to need to review, but understanding how the controller, routes, and index communicate were the key to today and what I understand clearly.  Interpreting the error messages in the browser were also a huge lightbulb today.
