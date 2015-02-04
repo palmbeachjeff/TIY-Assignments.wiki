@@ -65,3 +65,6 @@ I don't fully understand the flow of user => database => back to browser, hopefu
 
 2/3/2015
 I don't understand fully yet how instance variables and Classes all communicate in Rails, it seems like sometimes it's capitilized, other times it's plural, just the repetition of that should help quite a bit.
+
+2/4/2015
+Working through some of the differences between using Ruby and the nueces of Rails are still a little confusing at this point.  Also, the setup is still a little fuzzy, but getting closer to full comprehension.  
