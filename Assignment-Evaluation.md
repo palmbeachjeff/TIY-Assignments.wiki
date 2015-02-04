@@ -90,3 +90,6 @@ Our assignment was tough today in terms of the volume of material that we covere
 
 2/3/2015
 Today is going to be tough, I struggled through the home work yesterday, and this adds onto it quite a bit.  The assignment is clear, assignment of the ratings will be the most challenging part.
+
+2/4/2015
+A lot of HTML today and reading today, so homework is pretty clear...
