@@ -46,3 +46,6 @@ Seeding databases and reviewing that was helpful this morning.  It really helped
 
 2/3/2015
 I'm going to need to review, but understanding how the controller, routes, and index communicate were the key to today and what I understand clearly.  Interpreting the error messages in the browser were also a huge lightbulb today.
+
+2/4/2015
+Today, intereptting the error message, and knowing how to fix it were lightbulbs today and were hugely encouraging to see some of the documentation in action.
