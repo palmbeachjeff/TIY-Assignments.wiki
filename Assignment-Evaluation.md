@@ -93,3 +93,6 @@ Today is going to be tough, I struggled through the home work yesterday, and thi
 
 2/4/2015
 A lot of HTML today and reading today, so homework is pretty clear...
+
+2/5/2015
+We dived into Flash/notice and some more details and nuances of Rails, going through Restaurant Review is going to help quite a bit with creating To Do project...
