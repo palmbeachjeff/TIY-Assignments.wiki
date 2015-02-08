@@ -68,3 +68,6 @@ I don't understand fully yet how instance variables and Classes all communicate 
 
 2/4/2015
 Working through some of the differences between using Ruby and the nueces of Rails are still a little confusing at this point.  Also, the setup is still a little fuzzy, but getting closer to full comprehension.  
+
+2/5/2015
+There are certainly some things that I'm unsure how to do moving forward and creating this app, but set up and general concepts are something that I feel ok about moving forward with....
