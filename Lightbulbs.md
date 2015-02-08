@@ -49,3 +49,6 @@ I'm going to need to review, but understanding how the controller, routes, and i
 
 2/4/2015
 Today, intereptting the error message, and knowing how to fix it were lightbulbs today and were hugely encouraging to see some of the documentation in action.
+
+2/5/2015
+Using the error message when in a browser is something that seems to make a lot of sense in terms of how to fix the problem and get familiar with the process of building apps.
