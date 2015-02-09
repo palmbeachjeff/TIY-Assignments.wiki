@@ -71,3 +71,6 @@ Working through some of the differences between using Ruby and the nueces of Rai
 
 2/5/2015
 There are certainly some things that I'm unsure how to do moving forward and creating this app, but set up and general concepts are something that I feel ok about moving forward with....
+
+2/9/2015
+JavaScript is going to be a challenge today, and repetition with Rails
