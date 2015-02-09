@@ -96,3 +96,6 @@ A lot of HTML today and reading today, so homework is pretty clear...
 
 2/5/2015
 We dived into Flash/notice and some more details and nuances of Rails, going through Restaurant Review is going to help quite a bit with creating To Do project...
+
+2/9/2015
+We are reviewing JavaScript today and some of the differences between Ruby and JavaScript
