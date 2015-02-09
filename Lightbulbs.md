@@ -52,3 +52,6 @@ Today, intereptting the error message, and knowing how to fix it were lightbulbs
 
 2/5/2015
 Using the error message when in a browser is something that seems to make a lot of sense in terms of how to fix the problem and get familiar with the process of building apps.
+
+2/9/2015
+Going through the example of building out MVC had it's moments of both lightbulbs and confusion...
