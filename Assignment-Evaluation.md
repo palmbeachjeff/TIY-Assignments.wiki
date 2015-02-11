@@ -99,3 +99,6 @@ We dived into Flash/notice and some more details and nuances of Rails, going thr
 
 2/9/2015
 We are reviewing JavaScript today and some of the differences between Ruby and JavaScript
+
+2/10/2015
+Going to be challenging, writing the code itself won't be super hard, but going through the concepts and page by page will be quite a challenge.
