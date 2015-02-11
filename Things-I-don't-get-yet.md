@@ -74,3 +74,6 @@ There are certainly some things that I'm unsure how to do moving forward and cre
 
 2/9/2015
 JavaScript is going to be a challenge today, and repetition with Rails
+
+2/10/2015
+CoffeeScript is still unfamiliar as we briefly covered it by will be using it quite a bit moving forward.  The simplicity of it was nice though.  Also, AJAX being brand new is interesting in terms of how to use it .
