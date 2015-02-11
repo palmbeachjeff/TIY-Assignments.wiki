@@ -55,3 +55,8 @@ Using the error message when in a browser is something that seems to make a lot 
 
 2/9/2015
 Going through the example of building out MVC had it's moments of both lightbulbs and confusion...
+
+2/10/2015
+Light bulbs for today included the following:
+-Review of Jquery, and using a lot of the tags among the design elements
+-Ajax makes sense, but writing the code myself was a little confusing
